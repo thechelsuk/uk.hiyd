@@ -6,24 +6,15 @@ description: "How-to guides for Hiyd: getting started, configuring front matter 
 breadcrumb: true
 ---
 
-<div class="wrap prose-page">
+<div class="wrap page">
   <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/' | relative_url }}">Home</a> / Guides
+    <a href="{{ '/' | relative_url }}">Home</a> / <span aria-current="page">Guides</span>
   </nav>
-  <div class="page-head">
-    <p class="eyebrow">Guides</p>
-    <h1>Guides &amp; how-tos</h1>
-    <p>Short, practical walkthroughs for getting the most out of Hiyd on iPhone and iPad.</p>
-  </div>
+  <header class="page-head">
+    <h1 class="md-h1">Guides &amp; how-tos</h1>
+    <p class="page-head__summary">Short, practical walkthroughs for getting the most out of Hiyd on iPhone and iPad.</p>
+  </header>
 
-  <div class="guide-list">
-    {% assign guides = site.guides | sort: "order" %}
-    {% for g in guides %}
-    <a class="guide-card" href="{{ g.url | relative_url }}">
-      <h3>{{ g.title }}</h3>
-      <p>{{ g.summary }}</p>
-      <span class="arrow">→</span>
-    </a>
-    {% endfor %}
-  </div>
+  {% assign guides = site.guides | sort: "order" %}
+  {% include guide-index.html guides=guides %}
 </div>

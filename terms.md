@@ -2,7 +2,7 @@
 title: "Terms of service"
 eyebrow: "Legal"
 summary: "The terms you agree to by using the Hiyd app or extension."
-last_updated: "10 September 2026"
+last_updated: "18 December 2026"
 description: "Terms of Service for the Hiyd iOS app and Chrome extension: acceptable use, GitHub publishing, purchases, disclaimers and liability."
 ---
 
@@ -11,10 +11,10 @@ extension, you agree to these Terms. If you do not agree, do not use them.
 
 ## The service
 
-Hiyd helps you write Markdown content with YAML front matter for Jekyll sites,
-store it in your iCloud Drive, and optionally publish it to a GitHub repository
-you control. Writing, previewing and exporting happen on your device. Publishing
-sends the file you choose to GitHub on your behalf.
+Hiyd helps you write Markdown posts with YAML front matter for Jekyll sites,
+store them in your iCloud Drive, and, with Hiyd Plus, publish them to a GitHub
+repository you control. Writing, previewing and exporting happen on your
+device. Publishing sends the file you choose to GitHub on your behalf.
 
 ## Acceptable use
 
@@ -36,10 +36,21 @@ branch if you don't set one), and creates that branch if it doesn't exist.
 
 ## Purchases
 
-Hiyd is free. The app offers an optional annual subscription and optional one-off
-tips through Apple's In-App Purchase system. Subscriptions renew until cancelled;
-manage or cancel them in your Apple Account settings. Payments, refunds and
-renewals are handled by Apple under the
+Hiyd is free to download. Writing, previewing, saving, sharing and exporting
+posts are free. Publishing to GitHub, in the app and from Shortcuts, needs
+Hiyd Plus, a yearly subscription. The app also offers optional one-off tips,
+which unlock nothing. Both go through Apple's In-App Purchase system.
+
+Hiyd Plus is billed yearly to your Apple Account and renews automatically unless
+you cancel it at least 24 hours before the end of the current period. Manage or
+cancel it in your Apple Account settings.
+
+If you had a GitHub repository set up in Hiyd before Hiyd Plus, you get one free
+year of publishing from the day you first open that version. It isn't a
+subscription and doesn't renew. When it ends, publishing needs Hiyd Plus. A new
+install doesn't get a free year.
+
+Payments, refunds and renewals are handled by Apple under the
 [Apple Media Services Terms](https://www.apple.com/legal/internet-services/itunes/).
 
 ## Your content

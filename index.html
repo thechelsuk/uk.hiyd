@@ -10,95 +10,88 @@ faq_limit: 6
 <section class="hero">
   <div class="wrap hero__grid">
     <div class="hero__body">
-      <p class="eyebrow">The Jekyll companion app</p>
-      <h1>Write Jekyll posts on your phone. Publish to GitHub.</h1>
-      <p class="lede">
+      <h1 class="md-h1">Write Jekyll posts on your phone. Publish to GitHub.</h1>
+      <p class="hero__lede">
         Hiyd is a fast, private Markdown editor for iPhone and iPad. Draft a post,
         let Hiyd build the YAML front matter, then save it to iCloud Drive or
         commit it straight to your repository.
       </p>
-      {% include store-badges.html suffix="-hero" %}
-      <p class="hero__meta">Free · No account · iOS and iPadOS {{ site.min_ios_version }} or later · Made in the UK</p>
+      {% include store-badges.html %}
+      <ul class="hero__meta">
+        <li>Free to download</li>
+        <li>No account</li>
+        <li>iOS and iPadOS {{ site.min_ios_version }} or later</li>
+        <li>Made in the UK</li>
+      </ul>
     </div>
 
     <div class="hero__media">
       <img src="{{ '/assets/iphone-app-screen.png' | relative_url }}"
            alt="The Hiyd app on iPhone showing the Markdown editor"
-           width="1179" height="2422" loading="eager">
+           width="591" height="1286" loading="eager">
     </div>
   </div>
 </section>
 
-<section class="section section--sunk" id="how">
+<section class="section" id="how" aria-labelledby="how-title">
   <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>From idea to committed post in three steps</h2>
-    <div class="steps">
-      <div class="step">
+    <h2 class="md-h2" id="how-title">From idea to committed post in three steps</h2>
+    <ol class="steps">
+      <li>
         <h3>Draft</h3>
         <p>Type your title and body in a distraction-free Markdown editor, with a keyboard bar for formatting. Preview the rendered output any time.</p>
-      </div>
-      <div class="step">
+      </li>
+      <li>
         <h3>Front matter</h3>
         <p>Hiyd adds <code>title</code> and <code>date</code> automatically, plus your default fields. Change them for each post as you need.</p>
-      </div>
-      <div class="step">
+      </li>
+      <li>
         <h3>Save or publish</h3>
         <p>Store the <code>.md</code> file in iCloud Drive or on your device, share it anywhere, or commit it to a GitHub repository.</p>
-      </div>
-    </div>
+      </li>
+    </ol>
   </div>
 </section>
 
-<section class="section" id="features">
+<section class="section" id="features" aria-labelledby="features-title">
   <div class="wrap">
-    <p class="eyebrow">Features</p>
-    <h2>Everything you need to keep a Jekyll blog going</h2>
+    <h2 class="md-h2" id="features-title">Everything you need to keep a Jekyll blog going</h2>
     <p class="section-lead">Built for people who publish with Jekyll and GitHub Pages, and who do half their writing away from a desk.</p>
 
-    <div class="feature-grid">
+    <div class="features">
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
         <h3>Markdown editor with preview</h3>
         <p>A clean title-and-body editor with a keyboard bar for bold, links, headings, lists and quotes. On iPad and the unfolded iPhone Duo, the rendered post sits beside the editor and updates as you type.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg></span>
         <h3>Front matter, post by post</h3>
         <p><code>title</code> and <code>date</code> are always included. New posts start with your own Text, List or Boolean defaults, and each post keeps its own front matter when you edit it.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3v12a3 3 0 0 0 3 3h9"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/></svg></span>
         <h3>Publish to GitHub</h3>
-        <p>Commit posts to up to five repositories with a fine-grained access token. Choose the folder and branch, name each repo, set a commit-message template.</p>
+        <p>With Hiyd Plus, commit posts to up to five repositories with a fine-grained access token. Choose the folder and branch, name each repo, set a commit-message template.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 16a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.5A3.5 3.5 0 0 1 18 16H6z"/></svg></span>
         <h3>iCloud Drive storage</h3>
         <p>Files live in <em>iCloud Drive › Hiyd</em>, sync across your iPhone and iPad, and stay readable in any other app. With iCloud Drive off, they're saved on your device until you turn it on.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
         <h3>Face ID app lock</h3>
         <p>Optionally require Face ID, Touch ID or your passcode every time the app opens.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></svg></span>
         <h3>Shortcuts, Siri and deep links</h3>
-        <p>App Intents for creating, listing, reading, searching and publishing posts, plus <code>hiyd://</code> URL schemes for automation and widgets.</p>
+        <p>App Intents for creating, listing, reading, searching and publishing posts, plus <code>hiyd://</code> deep links for Shortcuts, other apps and widgets.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></span>
         <h3>Share to Hiyd</h3>
         <p>Share text or a link from Safari or any app. Selected text becomes a quote, and the link goes into the front matter as <code>source</code>.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span>
         <h3>Private by default</h3>
         <p>No analytics, no tracking, no account. The only network call is to GitHub, and only when you publish.</p>
       </div>
       <div class="feature">
-        <span class="feature__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></span>
         <h3>Make it yours</h3>
         <p>Light or dark mode, a custom tint colour, and a choice of app icons including a Liquid Glass icon.</p>
       </div>
@@ -106,104 +99,88 @@ faq_limit: 6
   </div>
 </section>
 
-<section class="section section--sunk">
-  <div class="wrap split">
-    <div class="split__body">
-      <p class="eyebrow">Publish to GitHub</p>
-      <h2>Your repo, your token, one tap</h2>
-      <p class="section-lead">Add a repository once and every post is a commit away — no laptop, no Git client.</p>
-      <ul>
+<section class="section section--publish" aria-labelledby="publish-title">
+  <div class="wrap publish">
+    <div class="publish__body">
+      <h2 class="md-h2" id="publish-title">Your repo, your token, one tap</h2>
+      <p class="section-lead">Add a repository once and every post is a commit away — no laptop, no Git client. Publishing comes with Hiyd Plus, £7.99 a year.</p>
+      <ul class="ticks">
         <li>Fine-grained personal access token, stored in the iOS Keychain</li>
         <li>Per-repo folder path — <code>_posts</code> by default</li>
         <li>An optional branch per repo, created from the default branch the first time you publish</li>
         <li>Commit-message templates with <code>{filename}</code>, <code>{title}</code> and <code>{datetime}</code></li>
-        <li>Overwrite protection when a file already exists at the path</li>
+        <li>A check before replacing a post that's already on GitHub</li>
         <li>A publish history of your most recent commits</li>
       </ul>
-      <p class="more-link"><a class="btn btn--ghost btn--sm" href="{{ '/guides/publish-to-github/' | relative_url }}">Read the publishing guide →</a></p>
+      <p class="more-link"><a href="{{ '/guides/publish-to-github/' | relative_url }}">Read the publishing guide</a></p>
     </div>
-    <div class="split__media">
-      <div class="frontmatter-card">
-        <div class="frontmatter-card__bar"><i></i><i></i><i></i><span>2026-09-10-hello-world.md</span></div>
+    <figure class="post-file">
+      <figcaption>2026-10-31-notes-on-the-second-draft.md</figcaption>
 <pre><span><b>---</b>
-<b>title:</b> Hello, world
-<b>date:</b> 2026-09-10
+<b>title:</b> Notes on the second draft
+<b>date:</b> 2026-10-31
 <b>author:</b> Sam
-<b>tags:</b> [jekyll, ios, writing]
-<b>draft:</b> false
+<b>tags:</b> [diary, experiments]
+<b>draft:</b> true
 <b>---</b>
 
-Written on the train, committed before
-the next stop.</span></pre>
-      </div>
-    </div>
+Do not publish this until
+I am myself again.</span></pre>
+    </figure>
   </div>
 </section>
 
-<section class="section" id="guides">
+<section class="section" id="guides" aria-labelledby="guides-title">
   <div class="wrap">
-    <p class="eyebrow">Guides</p>
-    <h2>Set it up the way you work</h2>
-    <div class="guide-list">
-      <a class="guide-card" href="{{ '/guides/getting-started/' | relative_url }}">
-        <h3>Getting started</h3>
+    <h2 class="md-h2" id="guides-title">Set it up the way you work</h2>
+    <ul class="guide-index">
+      <li>
+        <a href="{{ '/guides/getting-started/' | relative_url }}">Getting started</a>
         <p>Install Hiyd, write your first post and export it to your site.</p>
-        <span class="arrow">→</span>
-      </a>
-      <a class="guide-card" href="{{ '/guides/front-matter/' | relative_url }}">
-        <h3>Front matter defaults</h3>
-        <p>Configure the fields every new note should start with.</p>
-        <span class="arrow">→</span>
-      </a>
-      <a class="guide-card" href="{{ '/guides/publish-to-github/' | relative_url }}">
-        <h3>Publish to GitHub</h3>
+      </li>
+      <li>
+        <a href="{{ '/guides/front-matter/' | relative_url }}">Front matter defaults</a>
+        <p>Configure the fields every new post should start with.</p>
+      </li>
+      <li>
+        <a href="{{ '/guides/publish-to-github/' | relative_url }}">Publish to GitHub</a>
         <p>Create a token, add a repository and commit posts from your phone.</p>
-        <span class="arrow">→</span>
-      </a>
-      <a class="guide-card" href="{{ '/guides/shortcuts-and-siri/' | relative_url }}">
-        <h3>Shortcuts and Siri</h3>
+      </li>
+      <li>
+        <a href="{{ '/guides/shortcuts-and-siri/' | relative_url }}">Shortcuts and Siri</a>
         <p>Every App Intent Hiyd exposes, with example automations.</p>
-        <span class="arrow">→</span>
-      </a>
-      <a class="guide-card" href="{{ '/guides/deep-links/' | relative_url }}">
-        <h3>Deep links</h3>
-        <p>The <code>hiyd://</code> URL scheme for widgets and automation.</p>
-        <span class="arrow">→</span>
-      </a>
-      <a class="guide-card" href="{{ '/guides/share-to-hiyd/' | relative_url }}">
-        <h3>Share to Hiyd</h3>
+      </li>
+      <li>
+        <a href="{{ '/guides/deep-links/' | relative_url }}">Deep links</a>
+        <p>The <code>hiyd://</code> URL scheme for Shortcuts, other apps and widgets.</p>
+      </li>
+      <li>
+        <a href="{{ '/guides/share-to-hiyd/' | relative_url }}">Share to Hiyd</a>
         <p>Turn text or a link from any app into a new post.</p>
-        <span class="arrow">→</span>
-      </a>
-      <a class="guide-card" href="{{ '/guides/link-posts/' | relative_url }}">
-        <h3>Link posts with the Chrome extension</h3>
+      </li>
+      <li>
+        <a href="{{ '/guides/link-posts/' | relative_url }}">Link posts with the Chrome extension</a>
         <p>Capture a quote and its source, then publish a linked post.</p>
-        <span class="arrow">→</span>
-      </a>
-    </div>
+      </li>
+    </ul>
   </div>
 </section>
 
-<section class="section section--sunk" id="faq-home">
+<section class="section" id="faq-home" aria-labelledby="faq-title">
   <div class="wrap">
-    <p class="eyebrow">Questions</p>
-    <h2>Frequently asked questions</h2>
-    <div class="faq">
-      {% for item in site.data.faqs limit: page.faq_limit %}
-      <details>
-        <summary>{{ item.q }}</summary>
-        <div><p>{{ item.a }}</p></div>
-      </details>
-      {% endfor %}
-    </div>
-    <p class="more-link"><a class="btn btn--ghost btn--sm" href="{{ '/faq/' | relative_url }}">See all {{ site.data.faqs | size }} questions →</a></p>
+    <h2 class="md-h2" id="faq-title">Frequently asked questions</h2>
+    {% include faq-list.html items=site.data.faqs limit=page.faq_limit %}
+    <p class="more-link"><a href="{{ '/faq/' | relative_url }}">See all {{ site.data.faqs | size }} questions</a></p>
   </div>
 </section>
 
-<section class="section cta-band">
+<section class="section closing" aria-labelledby="closing-title">
   <div class="wrap">
-    <h2>Keep your Jekyll blog moving</h2>
-    <p class="section-lead section-lead--center">Free on the App Store. No account, no tracking, your files in your iCloud Drive.</p>
-    {% include store-badges.html suffix="-cta" %}
+    <h2 class="md-h2" id="closing-title">Keep your Jekyll blog moving</h2>
+    <p class="section-lead">Free on the App Store. Publish to GitHub with Hiyd Plus. No account, no tracking, your posts in your iCloud Drive.</p>
+    <ul class="closing__links">
+      <li><a href="{{ site.app_store_url }}">Get the app <span aria-hidden="true">↗</span></a></li>
+      <li><a href="{{ site.chrome_store_url }}">Get the Chrome extension <span aria-hidden="true">↗</span></a></li>
+    </ul>
   </div>
 </section>

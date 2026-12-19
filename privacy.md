@@ -2,7 +2,7 @@
 title: "Privacy policy"
 eyebrow: "Legal"
 summary: "What Hiyd does and does not collect, and where your content lives."
-last_updated: "25 November 2026"
+last_updated: "18 December 2026"
 description: "Hiyd's privacy policy: no accounts, no analytics in the app, content stored in your own iCloud Drive, and GitHub contacted only when you choose to publish."
 ---
 
@@ -32,6 +32,9 @@ website.
 - **GitHub personal access tokens**, if you add a repository for publishing, are
   stored in the **iOS Keychain**. They are not synced to us and cannot be
   displayed again after you save them.
+- **Your free year of Hiyd Plus**, if you had a GitHub repository set up before
+  Hiyd Plus, is recorded in the iOS Keychain on your device, with the date it
+  started. It isn't sent to us.
 
 ## When Hiyd connects to the internet
 
@@ -45,6 +48,10 @@ network request in one situation only:
   covered by [GitHub's Privacy Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 
 Hiyd does not send your content anywhere else, and does not contact us at all.
+
+**Buying Hiyd Plus or a tip** goes through Apple's App Store. Apple handles the
+payment and tells the app whether Hiyd Plus is active. We don't see your payment
+details or your Apple Account.
 
 ## The Chrome extension
 

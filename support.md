@@ -18,8 +18,8 @@ description: "Get help with Hiyd: quick start, links to the guides and FAQ, trou
 
 **iOS app** — Install from the [App Store]({{ site.app_store_url }}) (iOS
 {{ site.min_ios_version }}+), open the **Create** tab, write a title and body,
-then use **••• › Save** to keep the file in iCloud Drive (or on your device) or **••• › Publish** to
-commit it to GitHub.
+then use **••• › Save** to keep the post in iCloud Drive (or on your device)
+or **••• › Publish** to commit it to GitHub with Hiyd Plus.
 
 **Chrome extension** — Install from the
 [Chrome Web Store]({{ site.chrome_store_url }}), open a page you want to link to,
@@ -29,7 +29,7 @@ and use the extension to capture it as a Markdown link post.
 
 ### Settings says "Saving on this device"
 
-Hiyd stores notes in iCloud Drive. If Settings says it's **Saving on this device**,
+Hiyd stores posts in iCloud Drive. If Settings says it's **Saving on this device**,
 iCloud Drive isn't available and posts are kept on your device until it is. To
 turn iCloud on for Hiyd:
 
@@ -39,14 +39,19 @@ turn iCloud on for Hiyd:
 
 When iCloud Drive comes back, Hiyd moves the posts saved on your device into it.
 A post with the same name as one already in iCloud gets a number added, so
-nothing is overwritten.
+nothing is lost.
 
 ### A post didn't publish to GitHub
 
-- "Unable to access this repository" — re-check the username, the repository name
-  on its own (no `owner/` prefix), and that the token's **Contents** permission
-  is **Read and write** for that repo.
-- "File already exists" — confirm the overwrite prompt, or change the filename.
+- "Publish to GitHub" asks you to subscribe — publishing needs Hiyd Plus. If you
+  had a repository set up before Hiyd Plus, check the "Free until" date in
+  Settings › Hiyd Plus: after it, publishing needs a subscription. If you've
+  subscribed already, tap **Restore Purchases** there.
+- "Hiyd can't reach this repository with this token" — re-check the owner, the
+  repository name on its own (no `owner/` prefix), and that the token's
+  **Contents** permission is **Read and write** for that repo.
+- "Already on GitHub" — tap **Replace** to replace the post on GitHub, or
+  **Cancel** and change the filename.
 - "Too large" — the GitHub Contents API path is limited to 5 MB.
 - "Rate limit reached" — wait and try again.
 

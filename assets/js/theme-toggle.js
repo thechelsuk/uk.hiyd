@@ -28,7 +28,7 @@
   // explicit override — its `media` attribute only tracks the OS
   // preference, so once overridden both metas get the same colour.
   function updateThemeColorMeta(theme) {
-    var color = theme === "dark" ? "#17130c" : "#f8f4e9";
+    var color = theme === "dark" ? "#15110d" : "#e6dbc3";
     ["theme-color-light", "theme-color-dark"].forEach(function (id) {
       var meta = document.getElementById(id);
       if (meta) meta.setAttribute("content", color);

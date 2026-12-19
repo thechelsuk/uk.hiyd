@@ -10,6 +10,20 @@ Hiyd can commit a finished post straight into your Jekyll repository using the
 GitHub Contents API. You configure a repository once; after that, publishing is a
 single action from the editor or the Archive.
 
+<div class="callout"><strong>Hiyd Plus:</strong> publishing to GitHub, in the app
+and from Shortcuts, needs Hiyd Plus, a yearly subscription at £7.99. Subscribe in
+Settings › Hiyd Plus. Writing, previewing, saving, sharing and exporting stay
+free.</div>
+
+## Already set up before Hiyd Plus?
+
+If you had a GitHub repository set up in Hiyd before Hiyd Plus arrived, you
+get a free year of publishing from the day you first open the new version.
+There's nothing to set up: **Settings › Hiyd Plus** shows "Free until" and the
+date it ends. The free year doesn't renew and doesn't start a subscription.
+When it ends, publishing needs Hiyd Plus. A new install doesn't get a free
+year.
+
 ## 1. Create a fine-grained personal access token
 
 On GitHub (in a browser):
@@ -29,44 +43,45 @@ the blast radius is a single repo.</div>
 
 ## 2. Add the repository in Hiyd
 
-**Settings › GitHub Publishing › Add**. Fill in:
+**Settings › Hiyd Plus › Add Repository**. Fill in:
 
-| Field | Notes |
+| Field | What to enter |
 | --- | --- |
-| **Name** | A label for this repo in Hiyd, with an icon and colour of your choice. |
-| **GitHub Username** | The owner of the repository. |
+| **Owner** | The GitHub account that owns the repository. |
 | **Repository** | The repo name on its own, e.g. `blog`. |
-| **Folder Path** | Where posts are committed. Default is `_posts`. Leave blank for the repository root. |
+| **Folder** | Where posts are committed. Default is `_posts`. Leave blank for the repository root. |
 | **Branch** | Optional. Leave blank to publish to the repository's default branch. If the branch you name doesn't exist yet, Hiyd creates it from the default branch the first time you publish. |
-| **Personal Access Token** | Paste the token from step 1. |
-| **Commit message template** | Default `Add {filename} via Hiyd`. Placeholders: `{filename}`, `{title}`, `{datetime}`. |
+| **Access Token** | Paste the token from step 1. **How to make a token** repeats the steps above. |
+| **Label** | A name for this repo in Hiyd, with an icon and colour of your choice. |
+| **Commit Message** | Default `Add {filename} via Hiyd`. Placeholders: `{filename}`, `{title}`, `{datetime}`. |
 
-Hiyd validates the token against the repository before saving. Files are
+Hiyd checks the token against the repository before saving. Posts are
 committed to the **Branch** you set, or to the repository's default branch.
 
-The token is stored in the iOS Keychain. It cannot be shown again or edited after
-saving — to change it, remove the repository and add it back. You can store up to
-**five** repositories.
+The token is stored in the iOS Keychain, and Hiyd can't show it again. To change
+it, tap the repository in Settings › Hiyd Plus and enter a new token. You can add
+up to **five** repositories.
 
 ## 3. Publish
 
-From the editor's **••• › Publish**, or from a file in the **Archive**:
+From the editor's **••• › Publish**, or from a post in the **Archive**:
 
 1. Pick the repository.
-2. Hiyd checks whether a file already exists at that path. If it does, you are
-   asked to confirm an **overwrite**.
-3. Hiyd commits the file and shows a link to view the commit on GitHub.
+2. Hiyd checks whether a post is already at that path on GitHub. If it is, tap
+   **Replace** to replace it, or **Cancel**.
+3. Hiyd commits the post, with a **View on GitHub** link.
 
-Your most recent publishes are kept in a local history so you can see what went
-where.
+Your most recent publishes are listed under **Recent Activity** in Settings › Hiyd
+Plus, so you can see what went where.
 
 ## Limits and troubleshooting
 
 - **File size:** GitHub's Contents API is only practical for text, so Hiyd rejects
-  files larger than **5 MB** before sending anything.
-- **"Unable to access this repository":** check the username, the repository name
-  (no owner prefix), and that the token's **Contents** permission is
-  **Read and write** for that repo.
+  posts larger than **5 MB** before sending anything.
+- **"Hiyd can't reach this repository with this token":** check the owner, the
+  repository name (no owner prefix), and that the token's **Contents**
+  permission is **Read and write** for that repo.
 - **Rate limited:** GitHub's API has hourly limits; wait and retry.
-- **Wrong branch:** check the repository's **Branch** in Hiyd. To change it,
-  replace the repository's settings (you'll need to paste the token again).
+- **Wrong branch:** check the repository's **Branch** in Hiyd. To change it, tap
+  the repository in Settings › Hiyd Plus and change the branch (you'll need to
+  paste the token again).

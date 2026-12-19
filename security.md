@@ -2,7 +2,7 @@
 title: "Security"
 eyebrow: "Legal"
 summary: "How Hiyd is built to be safe, and how to report a vulnerability."
-last_updated: "10 September 2026"
+last_updated: "18 December 2026"
 description: "Hiyd's security model: local-first storage in iCloud Drive, GitHub tokens in the iOS Keychain, minimal network surface, and how to report a security issue."
 ---
 
@@ -15,14 +15,15 @@ works and how to report a problem.
   your device. Posts are stored as files in your iCloud Drive.
 - **One outbound connection.** The app contacts a single external service —
   `api.github.com` — and only when you publish a post. There is no Hiyd server,
-  telemetry endpoint or third-party SDK phoning home.
+  telemetry endpoint or third-party SDK phoning home. Hiyd Plus and tips are
+  bought through Apple's App Store, which handles the payment.
 - **No accounts.** There are no credentials for us to lose.
 
 ## Credential handling
 
 - **GitHub personal access tokens** are stored in the **iOS Keychain**. They are
-  write-once from your perspective: after saving, a token cannot be displayed or
-  edited — you remove and re-add the repository to change it.
+  write-once from your perspective: after saving, a token cannot be displayed. To
+  change it, you enter a new token for that repository.
 - We recommend **fine-grained** tokens scoped to a single repository with
   **Contents: Read and write** and nothing else, so a compromised token affects
   only that repo.

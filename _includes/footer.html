@@ -9,56 +9,59 @@
         <p>The Jekyll companion app. Draft Markdown posts with front matter on iPhone and iPad, then publish straight to GitHub.</p>
       </div>
 
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="{{ '/#features' | relative_url }}">Features</a></li>
-          <li><a href="{{ site.app_store_url }}">iOS app</a></li>
-          <li><a href="{{ site.chrome_store_url }}">Chrome extension</a></li>
-          <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
-        </ul>
-      </div>
+      <nav class="site-footer__links" aria-label="Footer">
+        <div>
+          <h2>Product</h2>
+          <ul>
+            <li><a href="{{ '/#features' | relative_url }}">Features</a></li>
+            <li><a href="{{ site.app_store_url }}">iOS app</a></li>
+            <li><a href="{{ site.chrome_store_url }}">Chrome extension</a></li>
+            <li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li>
+          </ul>
+        </div>
 
-      <div>
-        <h4>Guides</h4>
-        <ul>
-          <li><a href="{{ '/guides/getting-started/' | relative_url }}">Getting started</a></li>
-          <li><a href="{{ '/guides/front-matter/' | relative_url }}">Front matter defaults</a></li>
-          <li><a href="{{ '/guides/publish-to-github/' | relative_url }}">Publish to GitHub</a></li>
-          <li><a href="{{ '/guides/shortcuts-and-siri/' | relative_url }}">Shortcuts and Siri</a></li>
-          <li><a href="{{ '/guides/deep-links/' | relative_url }}">Deep links</a></li>
-          <li><a href="{{ '/guides/link-posts/' | relative_url }}">Link posts (Chrome)</a></li>
-        </ul>
-      </div>
+        <div>
+          <h2>Guides</h2>
+          <ul>
+            <li><a href="{{ '/guides/getting-started/' | relative_url }}">Getting started</a></li>
+            <li><a href="{{ '/guides/front-matter/' | relative_url }}">Front matter defaults</a></li>
+            <li><a href="{{ '/guides/publish-to-github/' | relative_url }}">Publish to GitHub</a></li>
+            <li><a href="{{ '/guides/shortcuts-and-siri/' | relative_url }}">Shortcuts and Siri</a></li>
+            <li><a href="{{ '/guides/deep-links/' | relative_url }}">Deep links</a></li>
+            <li><a href="{{ '/guides/link-posts/' | relative_url }}">Link posts (Chrome)</a></li>
+          </ul>
+        </div>
 
-      <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="{{ '/support/' | relative_url }}">Support</a></li>
-          <li><a href="https://github.com/thechelsuk/uk.hiyd/issues/new/choose">Feedback</a></li>
-          <li><a href="{{ '/privacy/' | relative_url }}">Privacy</a></li>
-          <li><a href="{{ '/terms/' | relative_url }}">Terms</a></li>
-          <li><a href="{{ '/security/' | relative_url }}">Security</a></li>
-          <li><a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></li>
-          <li><a href="https://thechels.uk/projects">Other apps ↗</a></li>
-        </ul>
-      </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="{{ '/support/' | relative_url }}">Support</a></li>
+            <li><a href="https://github.com/thechelsuk/uk.hiyd/issues/new/choose">Feedback</a></li>
+            <li><a href="{{ '/privacy/' | relative_url }}">Privacy</a></li>
+            <li><a href="{{ '/terms/' | relative_url }}">Terms</a></li>
+            <li><a href="{{ '/security/' | relative_url }}">Security</a></li>
+            <li><a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a></li>
+            <li><a href="https://thechels.uk/projects">Other apps ↗</a></li>
+          </ul>
+        </div>
 
-      <div>
-        <h4>Community</h4>
-        <ul>
-          <li><a href="{{ site.social.bluesky }}" rel="me">Bluesky</a></li>
-          <li><a href="{{ site.social.github }}">GitHub</a></li>
-        </ul>
-      </div>
+        <div>
+          <h2>Community</h2>
+          <ul>
+            <li><a href="{{ site.social.bluesky }}" rel="me">Bluesky</a></li>
+            <li><a href="{{ site.social.github }}">GitHub</a></li>
+          </ul>
+        </div>
+      </nav>
     </div>
 
     <div class="site-footer__legal">
-      <span>&copy; {{ 'now' | date: "%Y" }} Hiyd UK. Made in the UK by <a href="https://thechels.uk">thechelsuk</a>.</span>
-      <span>Not affiliated with or endorsed by the Jekyll project.</span>
-    </div>
-
-    <div class="theme-toggle-row">
+      <div>
+        <p>&copy; {{ 'now' | date: "%Y" }} Hiyd UK. Made in the UK by <a href="https://thechels.uk">thechelsuk</a>.</p>
+        <p>Not affiliated with or endorsed by the Jekyll project.</p>
+        <p class="site-footer__marks">Apple, the Apple logo and App Store are trademarks of Apple Inc., registered in the U.S. and other countries. Chrome Web Store and the Chrome logo are trademarks of Google LLC.</p>
+        <p class="site-footer__credits">Illustrations by Leonardo da Vinci and Alexander Graham Bell, public domain, via <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>. Photo by Dawid Tkocz on <a href="https://unsplash.com/photos/XXGBP1htoPw">Unsplash</a>.</p>
+      </div>
       <button type="button" class="theme-toggle" id="theme-toggle" title="Toggle light / dark theme">
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
           <circle cx="12" cy="12" r="4.5"/>
@@ -73,9 +76,5 @@
   </div>
 </footer>
 
-<!-- External + same-origin (assets/js/theme-toggle.js) rather than inline,
-     so it runs under a strict `default-src 'self'` CSP with no
-     'unsafe-inline', and data-cfasync="false" keeps Cloudflare Rocket
-     Loader from rewriting/deferring it — see the comment in
-     _includes/head.html. -->
 <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}" data-cfasync="false" defer></script>
+<script src="{{ '/assets/js/ink.js' | relative_url }}" defer></script>

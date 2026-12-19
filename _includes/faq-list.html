@@ -1,0 +1,9 @@
+<div class="faq">
+  {%- assign faq_limit = include.limit | default: include.items.size %}
+  {%- for item in include.items limit: faq_limit %}
+  <details>
+    <summary>{{ item.q }}</summary>
+    <div class="faq__answer"><p>{{ item.a }}</p></div>
+  </details>
+  {%- endfor %}
+</div>

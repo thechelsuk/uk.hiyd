@@ -7,10 +7,18 @@
 
 - q: "How much does Hiyd cost?"
   a: >-
-    Hiyd is free to download and use. There is an optional annual "Supporter"
-    subscription and one-off Small, Medium and Large tips inside the app if you
-    want to support development. None of the core features are locked behind a
-    purchase.
+    Hiyd is free to download. Writing, previewing, saving, sharing and exporting
+    posts are free. Publishing to GitHub, in the app and from Shortcuts, needs
+    Hiyd Plus, a yearly subscription at £7.99. There are also one-off Small,
+    Medium and Large tips, which unlock nothing.
+
+- q: "I already publish to GitHub. Do I have to pay?"
+  a: >-
+    Not straight away. If you had a GitHub repository set up in Hiyd before Hiyd
+    Plus arrived, you get a free year of publishing from the day you first open
+    the new version. Settings › Hiyd Plus shows the date it ends. The free year
+    doesn't renew and doesn't start a subscription: when it ends, publishing
+    needs Hiyd Plus. A new install doesn't get a free year.
 
 - q: "Which devices and iOS versions are supported?"
   a: >-
@@ -21,7 +29,7 @@
 
 - q: "Where are my posts stored?"
   a: >-
-    Notes are stored as .md files in your own iCloud Drive, in Files under iCloud
+    Posts are stored as .md files in your own iCloud Drive, in Files under iCloud
     Drive › Hiyd. Because they live in iCloud Drive they sync automatically across
     your iPhone and iPad and you can open them in any other app. If iCloud Drive
     is off, they're saved on your device instead (Files › On My iPhone › Hiyd).
@@ -33,12 +41,12 @@
     appears on your other devices signed in to the same Apple Account. If iCloud
     Drive is turned off, Hiyd saves posts on your device, and moves them into
     iCloud Drive when you turn it on. A post with the same name as one already
-    in iCloud is saved with a number added, so nothing is overwritten.
+    in iCloud is saved with a number added, so nothing is lost.
 
 - q: "How does publishing to GitHub work?"
   a: >-
-    In Settings › GitHub Publishing you add a repository: GitHub username,
-    repository name, a folder path (default is _posts), and a fine-grained
+    Publishing needs Hiyd Plus. In Settings › Hiyd Plus › Add Repository you
+    add the owner, the repository name, a folder (default is _posts), and a fine-grained
     personal access token scoped to that repository with Contents set to Read and
     write. You can also name a branch; leave it blank for the default branch.
     When you publish, Hiyd commits the Markdown file to that folder and branch
@@ -48,8 +56,8 @@
 
 - q: "Is my GitHub token safe?"
   a: >-
-    The token is stored in the iOS Keychain. It cannot be viewed or edited after
-    saving; to change it you remove the repository and add it again. Hiyd talks
+    The token is stored in the iOS Keychain. Hiyd can't show it again after
+    saving; to change it, tap the repository and enter a new token. Hiyd talks
     only to api.github.com when you publish, and only sends the file you are
     publishing. Use a fine-grained token limited to the single repository so its
     scope is minimal.
@@ -58,27 +66,28 @@
   a: >-
     Yes. title and date are always included and cannot be removed. In Settings ›
     Front Matter you can add your own default fields as Text, List or Boolean
-    values, reorder them by dragging, and delete them by swiping. Every new note
+    values, reorder them by dragging, and delete them by swiping. Every new post
     starts with those fields filled in, and you can change them for any one post
-    under Front Matter in the editor. Editing a saved post keeps its own front
+    from the Front Matter row at the top of the editor. Editing a saved post keeps its own front
     matter.
 
 - q: "Does Hiyd work with Shortcuts and Siri?"
   a: >-
-    Yes. Hiyd ships App Intents for creating a note, creating and saving a file,
-    listing files, reading a file's content, searching notes, publishing a post
-    and opening a specific page or file. Publish Post checks the post before it
-    sends anything, and won't overwrite a file on GitHub unless you turn
-    Overwrite on. You can trigger them from the Shortcuts app, Siri, or
+    Yes. Hiyd ships App Intents for creating a post, creating and saving a file,
+    listing files, reading a file's content, searching posts, publishing a post
+    and opening a specific page or file. Publish Post needs Hiyd Plus. It checks
+    the post before it sends anything, and won't replace a post on GitHub unless
+    you turn Replace on. You can trigger them from the Shortcuts app, Siri, or
     automations.
 
 - q: "Are there URL scheme deep links?"
   a: >-
     Yes. hiyd://create, hiyd://archive and hiyd://settings open those pages;
     hiyd://create?title=...&body=...&source=... pre-fills the editor; and
-    hiyd://file?filename=example.md&restore=true opens a saved file for editing.
-    Deep links work from Notes, Messages, widgets and the Shortcuts "Open URLs"
-    action.
+    hiyd://file?filename=example.md&restore=true opens a saved post for editing.
+    Deep links work from Shortcuts, other apps such as Notes and Messages, and
+    widgets made in apps like Scriptable. Settings › Advanced › Deep Links lists
+    them all.
 
 - q: "Can I share text or a link into Hiyd?"
   a: >-
@@ -94,7 +103,7 @@
 
 - q: "Can I lock the app?"
   a: >-
-    Yes. Turn on Biometric Lock in Settings to require Face ID, Touch ID or your
+    Yes. Turn on Biometric Lock in Settings › Advanced to require Face ID, Touch ID or your
     device passcode each time Hiyd opens.
 
 - q: "What file formats does Hiyd use?"

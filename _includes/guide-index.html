@@ -1,0 +1,8 @@
+<ul class="guide-index">
+  {%- for g in include.guides %}
+  <li>
+    <a href="{{ g.url | relative_url }}">{{ g.title }}</a>
+    <p>{{ g.summary }}</p>
+  </li>
+  {%- endfor %}
+</ul>
