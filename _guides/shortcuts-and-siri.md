@@ -34,7 +34,7 @@ Add these from the Shortcuts app by searching for **Hiyd**:
 | **List Files** | Limit (optional) | The posts in your Archive | No |
 | **Get File** | Filename | The post (with content and modified date) | No |
 | **Get File Content** | Filename | The post's text | No |
-| **Search Posts** | Search query | Matching posts | No |
+| **Search Posts** | Search Query | Matching posts | No |
 | **Publish Post** | Post, Site, Replace (off by default). Needs Hiyd Plus | The post's GitHub link | No |
 | **Open Page** | Create / Archive / Settings | — | Yes |
 | **Open File** | Filename, "Restore to Editor" toggle | — | Yes |
