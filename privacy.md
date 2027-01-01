@@ -2,13 +2,17 @@
 title: "Privacy policy"
 eyebrow: "Legal"
 summary: "What Hiyd does and does not collect, and where your content lives."
-last_updated: "18 December 2026"
+last_updated: "31 December 2026"
 description: "Hiyd's privacy policy: no accounts, no analytics in the app, content stored in your own iCloud Drive, and GitHub contacted only when you choose to publish."
 ---
 
 Hiyd ("we", "our", "us") makes the Hiyd iOS app and the Hiyd Chrome extension.
 This policy explains what happens to your information when you use them and this
 website.
+
+The privacy policy for all our apps is at
+[privacy.thechels.uk](https://privacy.thechels.uk/). Hiyd's section has a table of
+what goes where.
 
 ## The short version
 
